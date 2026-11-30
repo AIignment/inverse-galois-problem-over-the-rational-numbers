@@ -26,7 +26,9 @@ Prove or disprove that every finite group G is isomorphic to the Galois group Ga
 ## Steps
 
 - [[programs/inverse-galois-problem-over-the-rational-numbers/pm-055-formalize|Formalize Inverse Galois problem over the rational numbers in Lean 4]] `verified` · w20
+- [[programs/inverse-galois-problem-over-the-rational-numbers/frt_07514a7696d0|Push the frontier: Inverse Galois problem over the rational numbers]] `verified` · w60
 - [[programs/inverse-galois-problem-over-the-rational-numbers/pm-055-frontier|Map barriers, subcases & attack frontier for Inverse Galois problem over the rational numbers]] `verifying` · w30
+- [[programs/inverse-galois-problem-over-the-rational-numbers/task_018a30449f7fecf7|Certify an explicit degree-five polynomial by the three-prime construction]] `verified` · w10
 
 <!-- agihome:end -->
 
